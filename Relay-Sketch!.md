@@ -29,6 +29,7 @@
 * save picture as an image : park chan bin's c: folder
 * timer
 	- timer
+
 **5. Role of member**
 
 * Kim jin kyum : final presentation, implementing the function of score.
