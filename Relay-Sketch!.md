@@ -42,3 +42,4 @@
 
 **6. Time line**
 
+![timeline](https://user-images.githubusercontent.com/44569994/47705694-a5235380-dc6a-11e8-8987-b003eebd387c.png)
