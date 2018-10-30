@@ -45,7 +45,7 @@ The games we designed follow the steps below.
 9) The game is over.
 
 [example for category]
-![abc](https://user-images.githubusercontent.com/44570226/47697159-2cfa6500-dc4d-11e8-994f-ebda4ea4048c.png)
+![default](https://user-images.githubusercontent.com/44570226/47722038-d6b11480-dc94-11e8-9a7d-1b10a5ec3578.png)
 
 
 **2. Contents (Server - Client)**
