@@ -3,9 +3,13 @@
 * 음식 : 자장면, 떡볶이, 피자, 핫도그, 소떡소떡, 아이스크림, 감자튀김, 김밥, 햄버거, 조각케이크, 월남쌈, 
 
 2. Contents (Server - Client)
+
 [server -> client]
+
 category(the type of words), words , send picture to other players, cheting , score
+
 [client -> server]
+
 nickname, team information, picture drawn by self, time
 
 3. Key features
