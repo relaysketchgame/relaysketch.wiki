@@ -1,6 +1,6 @@
 
 **0. Main goal**
-* To implement relay sketch game using the network socket programming
+* To implement Relay Sketch game using the network socket programming
 
 
 **1. Relay Sketch game& rules**
