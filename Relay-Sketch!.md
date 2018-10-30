@@ -7,13 +7,13 @@
 * 동물 : 원숭이 , 강아지 , 고양이 , 코끼리 , 기린 , 호랑이 ,사자
 2. Contents (Server - Client)
 
-[server -> client]
+-[server -> client]
 
-category(the type of words), words , send picture to other players, cheting , score
+*category(the type of words), words , send picture to other players, cheting , score
 
-[client -> server]
+-[client -> server]
 
-nickname, team information, picture drawn by self, time
+*nickname, team information, picture drawn by self, time
 
 3. Key features
 * play in different place : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
