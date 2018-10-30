@@ -1,7 +1,7 @@
 ![abc](https://user-images.githubusercontent.com/44570226/47697159-2cfa6500-dc4d-11e8-994f-ebda4ea4048c.png)
 
 
-2. Contents (Server - Client)
+**2. Contents (Server - Client)**
 
    [server -> client]
  
@@ -11,7 +11,7 @@
 
      nickname, team information, picture drawn by self, time
 
-3. Key features
+**3. Key features**
 * play in different place : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
 * entertaining : You could have more fun and entertaining because it is a game that communicates with other people, not a personal game that reaches a level or perform any mission.
 * convenient : The users can play the game with his/her computer without needing any pen or paper. The server manages and provides everything that needed for the game.
@@ -19,7 +19,7 @@
 * time bomb : The game is forcibly terminated after 100 seconds given to each team.
 * chatting is flexible : Block chatting while the user is drawing not to sharing answers.
 
-4. Required technology
+**4. Required technology**
 * socket() : use socket for communication (sending pictures, chatting)
 * thread() : separate players in two teams also in players.
 * java swing 
@@ -29,7 +29,7 @@
 * save picture as an image : park chan bin's c: folder
 * timer
 	- timer
-5. Role of member
+**5. Role of member**
 
 * Kim jin kyum : final presentation, implementing the function of score.
 
@@ -38,3 +38,6 @@
 * park chan bin : proposal presentation, implementing the function of draw.
 
 * Cho so young : responsible for manage GitHub , implementing function of socket.
+
+**6. Time line**
+
