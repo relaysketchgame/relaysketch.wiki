@@ -9,7 +9,7 @@
 
 It is a game in which team members draw and pass the drawing in the prescribed order.
 
-and the last person matches the answer after seeing the drawing.
+And the last person matches the answer after seeing the drawing.
 
 The games we designed follow the steps below.
 
