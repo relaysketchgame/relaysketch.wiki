@@ -6,13 +6,9 @@
 * 사자성어 : 새옹지마 , 오매불망 , 죽마고우 , 대기만성 , 과유불급
 * 동물 : 원숭이 , 강아지 , 고양이 , 코끼리 , 기린 , 호랑이 ,사자
 2. Contents (Server - Client)
-
--[server -> client]
-
+ [server -> client]
 *category(the type of words), words , send picture to other players, cheting , score
-
--[client -> server]
-
+ [client -> server]
 *nickname, team information, picture drawn by self, time
 
 3. Key features
