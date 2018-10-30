@@ -9,6 +9,7 @@ It is a game in which team members draw and pass the drawing in the prescribed o
 and the last person matches the answer after seeing the drawing.
 
 The games we designed follow the steps below.
+
 [Rule]
 * In principle, you cannot go out during a game, but if someone go out during a game, stop the game.
 * Last person has only one chance for matching the answer.
@@ -43,6 +44,7 @@ The games we designed follow the steps below.
 
 9) The game is over.
 
+[example for category]
 ![abc](https://user-images.githubusercontent.com/44570226/47697159-2cfa6500-dc4d-11e8-994f-ebda4ea4048c.png)
 
 
