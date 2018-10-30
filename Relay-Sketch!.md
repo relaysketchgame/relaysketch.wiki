@@ -6,10 +6,14 @@
 * 사자성어 : 새옹지마 , 오매불망 , 죽마고우 , 대기만성 , 과유불급
 * 동물 : 원숭이 , 강아지 , 고양이 , 코끼리 , 기린 , 호랑이 ,사자
 2. Contents (Server - Client)
- [server -> client]
-*category(the type of words), words , send picture to other players, cheting , score
- [client -> server]
-*nickname, team information, picture drawn by self, time
+
+   [server -> client]
+ 
+     category(the type of words), words , send picture to other players, chatting , score
+ 
+   [client -> server]
+
+     nickname, team information, picture drawn by self, time
 
 3. Key features
 * play in different place : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
@@ -20,8 +24,8 @@
 * chatting is flexible : Block chatting while the user is drawing not to sharing answers.
 
 4. Required technology
-* socket() : use socket for communication (sending pictures, chetting)
-* thread() : seperate players in two teams also in players.
+* socket() : use socket for communication (sending pictures, chatting)
+* thread() : separate players in two teams also in players.
 * java swing 
 		- text field : type the nickname of players
 		- button : select the team
