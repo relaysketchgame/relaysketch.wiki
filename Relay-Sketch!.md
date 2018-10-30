@@ -30,7 +30,11 @@
 * timer
 	- timer
 5. Role of member
+
 Kim jin kyum: final presentation, implementing the function of score.
+
 정은서: final report, responsible for wiki page, implementing the function of timeout.
+
 park chan bin: proposal presentation, implementing the function of draw.
+
 조소영: responsible for manage GitHub , implementing function of socket.
