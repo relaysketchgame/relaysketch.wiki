@@ -1,7 +1,7 @@
 ![abc](https://user-images.githubusercontent.com/44570226/47697159-2cfa6500-dc4d-11e8-994f-ebda4ea4048c.png)
 
 
-**0. Main goal
+**0. Main goal**
 * To implement relay sketch game using the network socket programming
 
 
