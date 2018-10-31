@@ -25,8 +25,7 @@ The games we designed follow the steps below.
 [Process]
 1) 6 users enter 
 	(Select nickname and whether team A or B.)
-	
-If one team has more than three members, other users are automatically assigned the other team.
+	If one team has more than three members, other users are automatically assigned the other team.
 
 ![type name](https://user-images.githubusercontent.com/44570226/47706250-19122b80-dc6c-11e8-8ca2-563164de8ff0.png)
 ![team](https://user-images.githubusercontent.com/44570226/47706939-cf2a4500-dc6d-11e8-8d93-13187b194cff.png)
