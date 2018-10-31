@@ -48,7 +48,9 @@ The games we designed follow the steps below.
 
 9) The game is over.
 
+
 [Example for category]
+
 ![default](https://user-images.githubusercontent.com/44570226/47722038-d6b11480-dc94-11e8-9a7d-1b10a5ec3578.png)
 
 
