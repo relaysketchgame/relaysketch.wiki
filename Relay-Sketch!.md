@@ -18,7 +18,7 @@ The games we designed follow the steps below.
 * Last person has only one chance for matching the answer.
 * the sequence is random and it delivered to players when they entered the game.
 * The time given for each team is 100 seconds. each team members share this time in their their team.
-* First person draw the picture and send it to next person, next person starts to draw in new paper what he guess it was.
+* First person draw the picture and send it to next person, next person starts to draw in new paper what he guess what the given word was.
 * After 100 seconds, the game will end regardless of the order of players.
 * The same nickname cannot be used
 
