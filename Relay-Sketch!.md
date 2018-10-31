@@ -34,6 +34,7 @@ The games we designed follow the steps below.
 3) Randomly selected categories from 1 to 8 are shown to all members.
 4) Show word or sentence within categories only to first user of each team in random order.
 5) The first user draws a picture, and hand over the picture to the next user in the order.
+
 ![relay sketch](https://user-images.githubusercontent.com/44570226/47706408-71492d80-dc6c-11e8-8497-38564e16686c.png)
 
 6) The second member draws what guess he was and hands over to the last person.
