@@ -1,1 +1,5 @@
-program 설명
+## Main Goal
+
+
+
+## Member info
