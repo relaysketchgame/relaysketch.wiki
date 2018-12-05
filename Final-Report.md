@@ -1,1 +1,0 @@
-# [Main goal](https://github.com/relaysketchgame/relaysketch/wiki/Main-Goal)
