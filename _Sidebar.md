@@ -1,4 +1,4 @@
 # Final Report
-## Main Goal
+## [Main Goal 설명?](https://github.com/relaysketchgame/relaysketch/wiki/Main-Goal)
 ## Content
 ## Technology
