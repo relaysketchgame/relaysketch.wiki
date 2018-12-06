@@ -52,7 +52,8 @@ To implement Relay Sketch game using the network socket programming
 #### Server-Client protocol
    [server -> client]
   
-     category(the type of words), words , send picture to other players, chatting , score , all members names 
+     category(the type of words), words , send picture to other players, chatting , score 
+     all members names 
  
    [client -> server]
 
