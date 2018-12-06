@@ -45,3 +45,8 @@ To implement Relay Sketch game using the network socket programming
 
 <br><br>
 ## Member info
+
+
+<br><br>
+## Server to Client
+#### Server-Client protocol
