@@ -23,8 +23,8 @@ To implement Relay Sketch game using the network socket programming
 1. Each users connect IP and enter name select team.
        * If IP not connect then user can't enter name
 
-<br>
-2. If one team has more than three members, other users are automatically assigned the other team.<br>
+![](C:\Users\김진겸\Desktop\gamepanel.png)
+1. If one team has more than three members, other users are automatically assigned the other team.
 1. The game starts After Three second six player all enter game and assign team.
  1. Randomly selected categories from 1 to 6 are shown to all members.
  1. Show word within categories only to first user of each team in random order.
