@@ -64,7 +64,7 @@ To implement Relay Sketch game using the network socket programming
 
 1) Server continue to count the number of users that gets in , also when someone gets out Server also checks it . 
 
-2) Server continue to give members name to users when new users gets in Server sends "<TEAMVIEW>" to users with member.size and member's each name so that users ui can update the joining member.
+2) Server continue to give members name to users when new users gets in Server sends '<TEAMVIEW>' to users with member.size and member's each name so that users ui can update the joining member.
 
 3) So when the members are all in (6 peoples in) then Server gives clients "<ALLIN>" message to begin the game. give_category("A" or "B") to show users what the category is.
 
