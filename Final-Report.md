@@ -50,6 +50,15 @@ To implement Relay Sketch game using the network socket programming
 <br><br>
 ## Server to Client
 #### Server-Client protocol
+   [server -> client]
+  
+     category(the type of words), words , send picture to other players, chatting , score , all members names 
+ 
+   [client -> server]
+
+     nickname, team information, picture drawn by self , 
+
+
 
 1) Server continue to count the number of users that gets in , also when someone gets out Server also checks it . 
 
