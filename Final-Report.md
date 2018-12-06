@@ -70,7 +70,7 @@ To implement Relay Sketch game using the network socket programming
 
 4) Client gets "<ALLIN>" which means user UI count 3 , 2 , 1 and starts. and the sequence of them shows above the chatting zone.
 
-5) only to first user give word which is randomly chosen in the set of given category. It also chosen randomly. and give "<SEND>" and "<START>" , "<SEND>" is for give drawingpanel to user which is in turn and "<START>" is for waiting until the send button in drawingpanel is pressed. button is for saving the picture which is drawn and give server message "<send>".
+5) only to first user give word which is randomly chosen in the set of given category. It also chosen randomly. and give "<SEND>" and "<START>" , "<SEND>" is for give drawingpanel to user which is in turn and ""<START>"" is for waiting until the send button in drawingpanel is pressed. button is for saving the picture which is drawn and give server message "<send>".
 
 6) If Server get message "<send>" first check which team memeber send it , we seperate the socket and several things by team A and B. So it is neceesary.
 
