@@ -1,3 +1,4 @@
+
 ## Main Goal
 To implement Relay Sketch game using the network socket programming
 <br><br>
@@ -20,12 +21,15 @@ To implement Relay Sketch game using the network socket programming
  #### Process
 
 ***
-1. Each users connect IP and enter name select team.
-       <br>* If IP not connect then user can't enter name
-![gamepanel](https://user-images.githubusercontent.com/44569994/49574741-6a58bd80-f984-11e8-928f-5a5f1a0cb6cd.png)
-![ipmatch](![gamepanel](https://user-images.githubusercontent.com/44569994/49575373-e0115900-f985-11e8-80dc-95c6887a25b8.png))
-1. If one team has more than three members, other users are automatically assigned the other team.
-![teamfull](https://user-images.githubusercontent.com/44570226/49585321-5ff8ec80-f9a1-11e8-94e0-a90cdbfda1b2.png)
+##### 1. Each users connect IP and enter name select team.
+        
+`If IP not connect then user can't enter name `
+<br><br><img id= "login game panel" src="https://user-images.githubusercontent.com/44569994/49574741-6a58bd80-f984-11e8-928f-5a5f1a0cb6cd.png" width="50%"><br>
+      ` If IP connect then user can enter name`
+<br><br><img id= "ip check" src="https://user-images.githubusercontent.com/44569994/49604238-bfbabc00-f9d0-11e8-93fe-9dfa48cfea00.png"  width="50%"><br></br>
+2. If one team has more than three members, other users are automatically assigned the other team.
+<br>
+<img id="team" src="https://user-images.githubusercontent.com/44570226/49585321-5ff8ec80-f9a1-11e8-94e0-a90cdbfda1b2.png" width="50%" >
 1. The game starts After Three second six player all enter game and assign team.
  1. Randomly selected categories from 1 to 6 are shown to all members.
  1. Show word within categories only to first user of each team in random order.
