@@ -53,11 +53,11 @@ To implement Relay Sketch game using the network socket programming
    [server -> client]
   
      category(the type of words), words , send picture to other players, chatting , score ,
-     all members names 
+     all members names , result from given answer
  
    [client -> server]
 
-     nickname, team information, picture drawn by self
+     nickname, team information, picture drawn by self , answer
 
 
 
