@@ -52,12 +52,12 @@ To implement Relay Sketch game using the network socket programming
 #### Server-Client protocol
    [server -> client]
   
-     category(the type of words), words , send picture to other players, chatting , score 
+     category(the type of words), words , send picture to other players, chatting , score ,
      all members names 
  
    [client -> server]
 
-     nickname, team information, picture drawn by self , 
+     nickname, team information, picture drawn by self
 
 
 
