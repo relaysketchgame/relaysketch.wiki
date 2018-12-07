@@ -37,4 +37,4 @@
 
 ##### 11. Then update the scorepanel after message < SCORE>. After third user type the answer, the given word is changed and the drawing panel goes to first sequence user , repeat this sequence until given timer is over. 
 
-
+## Key feature
