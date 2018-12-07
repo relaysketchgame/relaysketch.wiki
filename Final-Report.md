@@ -47,9 +47,12 @@ To implement Relay Sketch game using the network socket programming
 ` All user receive same drawing panel`
 <br><img id="drawing panel" src= "https://user-images.githubusercontent.com/44569994/49649544-d3b3fb80-fa6c-11e8-8ce6-fbd1383d3201.png" width="60%" ><br><br>
 ##### 6. The second member draws what guess he was and hands over to the last person.
+<img id="second user" src= "https://user-images.githubusercontent.com/44569994/49659113-d6bbe580-fa86-11e8-9aa8-e6e5915f06c9.png" width="60%" ><br><br>
 
 ##### 7. The last member looks at passed drawing and deduce answer. get one point if the last person match the answer.
    ` The chance of answering is only one.`
+<br><img id="Last user" src= "https://user-images.githubusercontent.com/44569994/49659112-d6bbe580-fa86-11e8-8937-8094836da7ea.png" width="60%" ><br><br>
+
 ##### 8. After the limited 100 seconds, the team with the highest points wins. if point of two team is same, then two teams are draw.
 ##### 9. And if all player want to  restart game this member, The game is Restart.
      
