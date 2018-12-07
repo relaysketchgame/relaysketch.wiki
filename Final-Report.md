@@ -61,9 +61,8 @@ To implement Relay Sketch game using the network socket programming
 
 
 <br><br>
-## Member info &Role
-
+## Information of members
 
 
 <br><br>
-
+## Role of members
