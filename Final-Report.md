@@ -10,6 +10,8 @@ To implement Relay Sketch game using the network socket programming
 <br><br>
 #### Game Rule
 
+***
+
  1. In principle, you cannot go out during a game, but if someone go out during a game, stop the game.`
 2. Last person has only one chance for matching the answer.`
  3. the sequence is random and it delivered to players when they entered the game.`
@@ -61,19 +63,6 @@ To implement Relay Sketch game using the network socket programming
 
 
 <br><br>
-## Server to Client
-#### Server-Client protocol
-   [server -> client]
-  
-     category(the type of words), words , send picture to other players, chatting , score ,
-     all members names , result from given answer
- 
-   [client -> server]
-
-     nickname, team information, picture drawn by self , answer
-
-
-
 
 ## Technology
 
