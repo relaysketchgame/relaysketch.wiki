@@ -38,11 +38,11 @@ To implement Relay Sketch game using the network socket programming
 `User wait until another users enter game so satisfy number of game players.`
 <img id="waiting" src="https://user-images.githubusercontent.com/44569994/49628989-8c0c8000-fa2a-11e8-98ce-6e7dc17dfaa7.png" width="60%" ><br><br>
 ##### 4. Randomly selected sequence  and category from 1 to 3 are shown to all members.
- <img id="game_panel_1" src= "https://user-images.githubusercontent.com/44569994/49629477-0938f480-fa2d-11e8-98da-dff11ba5ff12.png" width="60%" ><br><br>
-`But the word only to first user of each team in random order.`
-<br><br><img id="game_panel" src="https://user-images.githubusercontent.com/44569994/49629313-4a7cd480-fa2c-11e8-8a71-d6f2263171b9.png" width="60%" ><br><br>
-
+<img id="game_panel_3" src= "https://user-images.githubusercontent.com/44569994/49629316-4bae0180-fa2c-11e8-8f8c-3b957fe8ffae.png" width="60%" ><br><br>
+` But the word only to first user of each team in random order.`
+<img id="game_panel_1" src= "https://user-images.githubusercontent.com/44569994/49629477-0938f480-fa2d-11e8-98da-dff11ba5ff12.png" width="60%" ><br><br>
 ##### 5. The first user draws a picture, and hand over the picture to the next user in the order.
+
 ##### 6. The second member draws what guess he was and hands over to the last person.
 ##### 7. The last member looks at passed drawing and deduce answer. get one point if the last person match the answer.
     * The chance of answering is only one.
