@@ -50,7 +50,7 @@ To implement Relay Sketch game using the network socket programming
    ` The chance of answering is only one.`
 ##### 8. After the limited 100 seconds, the team with the highest points wins. if point of two team is same, then two teams are draw.
 ##### 9. And if all player want to  restart game this member, The game is Restart.
-     ` if one player don't want to restart, then game is over.`
+     `if one player don't want to restart, then game is over.`
 
 
 <br><br>
