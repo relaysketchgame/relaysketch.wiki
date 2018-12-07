@@ -9,8 +9,9 @@
      nickname, team information, picture drawn by self , answer
 
 <br>
+
 ## Relay sketch Server-Client Protocol
-`The all server messages format are <UPPERCASE>`
+`The all server messages format are <UPPERCASE>` 
 
 ***
 
