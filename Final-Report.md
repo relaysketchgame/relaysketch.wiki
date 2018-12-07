@@ -24,29 +24,30 @@ To implement Relay Sketch game using the network socket programming
 ##### 1. Each users connect IP and enter name select team.
         
 `If IP not connect then user can't enter name `
-<br><br><img id= "login game panel" src="https://user-images.githubusercontent.com/44569994/49574741-6a58bd80-f984-11e8-928f-5a5f1a0cb6cd.png" width="50%"><br>
+<br><br><img id= "login game panel" src="https://user-images.githubusercontent.com/44569994/49574741-6a58bd80-f984-11e8-928f-5a5f1a0cb6cd.png" width="60%"><br>
       ` If IP connect then user can enter name`
-<br><br><img id= "ip check" src="https://user-images.githubusercontent.com/44569994/49604238-bfbabc00-f9d0-11e8-93fe-9dfa48cfea00.png"  width="50%"><br>
+<br><br><img id= "ip check" src="https://user-images.githubusercontent.com/44569994/49604238-bfbabc00-f9d0-11e8-93fe-9dfa48cfea00.png"  width="60%"><br>
    `If name is unique then user can select team`
-<br><br><img id="name check" src="https://user-images.githubusercontent.com/44569994/49605972-63a66680-f9d5-11e8-9e40-dbe73448c975.png" width="40%"><br>
+<br><br><img id="name check" src="https://user-images.githubusercontent.com/44569994/49605972-63a66680-f9d5-11e8-9e40-dbe73448c975.png" width="60%"><br>
 `If name is duplicate then the name is not accepted, user select team until user enter new unique name`
-<br><br><img id="name duplicate" src="https://user-images.githubusercontent.com/44569994/49605993-728d1900-f9d5-11e8-873b-fe0d9e61581a.png" width="40%"><br>
+<br><br><img id="name duplicate" src="https://user-images.githubusercontent.com/44569994/49605993-728d1900-f9d5-11e8-873b-fe0d9e61581a.png" width="60%"><br>
 ##### 2. If one team has more than three members, other users are automatically assigned the other team.
-<img id="team" src="https://user-images.githubusercontent.com/44570226/49585321-5ff8ec80-f9a1-11e8-94e0-a90cdbfda1b2.png" width="40%" ><br><br>
+<img id="team" src="https://user-images.githubusercontent.com/44570226/49585321-5ff8ec80-f9a1-11e8-94e0-a90cdbfda1b2.png" width="60%" ><br><br>
 
 ##### 3. The game starts After Three second six player all enter game and assign team.
 `User wait until another users enter game so satisfy number of game players.`
-<br><br><img id="waiting room" src="https://user-images.githubusercontent.com/44569994/49606680-5b4f2b00-f9d7-11e8-934c-52474b1c88e2.png" width="40%" ><br>
+<img id="waiting" src="https://user-images.githubusercontent.com/44569994/49628989-8c0c8000-fa2a-11e8-98ce-6e7dc17dfaa7.png" width="60%" ><br><br>
+##### 4. Randomly selected sequence  and category from 1 to 3 are shown to all members.
+ <img id="game_panel_1" src= https://user-images.githubusercontent.com/44569994/49629477-0938f480-fa2d-11e8-98da-dff11ba5ff12.png" width="60%" ><br><br>
+`But the word only to first user of each team in random order.`
+<br><br><img id="game_panel" src="https://user-images.githubusercontent.com/44569994/49629313-4a7cd480-fa2c-11e8-8a71-d6f2263171b9.png" width="60%" ><br><br>
 
- 1. Randomly selected categories from 1 to 6 are shown to all members.
- 1. Show word within categories only to first user of each team in random order.
-    * The order, content of word is same as A and B.
- 1. The first user draws a picture, and hand over the picture to the next user in the order.
- 1. The second member draws what guess he was and hands over to the last person.
- 1. The last member looks at passed drawing and deduce answer. get one point if the last person match the answer.
+##### 5. The first user draws a picture, and hand over the picture to the next user in the order.
+##### 6. The second member draws what guess he was and hands over to the last person.
+##### 7. The last member looks at passed drawing and deduce answer. get one point if the last person match the answer.
     * The chance of answering is only one.
-1. After the limited 100 seconds, the team with the highest points wins. if point of two team is same, then two teams are draw!
- 1. And if all player want to  restart game this member, The game is Restart.
+##### 8. After the limited 100 seconds, the team with the highest points wins. if point of two team is same, then two teams are draw.
+##### 9. And if all player want to  restart game this member, The game is Restart.
      * if one player don't want to restart, then game is over.
 
 
