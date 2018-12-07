@@ -95,3 +95,7 @@ To implement Relay Sketch game using the network socket programming
 
 11) Then update the scorepanel after sending messages above. After third user type the answer, the given word is changed and the drawing panel goes to first sequence user , repeat this sequence until given timer is over. 
 
+
+
+##Technology
+
