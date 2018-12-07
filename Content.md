@@ -1,12 +1,14 @@
-## Server- Client.
+## Server to Client
+   [server -> client]
+  
+     category(the type of words), words , send picture to other players, chatting , score ,
+     all members names , result from given answer
+ 
+   [client -> server]
 
+     nickname, team information, picture drawn by self , answer
 
-
-
-
-
-
-
+<br>
 ## Relay sketch Server-Client Protocol
 `The all server messages format are <UPPERCASE>`
 
