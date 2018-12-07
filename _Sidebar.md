@@ -6,8 +6,7 @@
 #### 타임라인
 #### role of memebers
 
-## Content
-#### Game Rule
+## [Content](https://github.com/relaysketchgame/relaysketch/wiki/Content)
 #### Protocol
 
 ## Technology
