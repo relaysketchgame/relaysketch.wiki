@@ -38,3 +38,17 @@
 ##### 11. Then update the scorepanel after message < SCORE>. After third user type the answer, the given word is changed and the drawing panel goes to first sequence user , repeat this sequence until given timer is over. 
 
 ## Key feature
+
+* **play in different place** : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
+
+* **entertaining** : You could have more fun and entertaining because it is a game that communicates with other people, not a personal game that reaches a level or perform any mission.
+
+* **convenient** : The users can play the game with his/her computer without needing any pen or paper. The server manages and provides everything that needed for the game.
+
+* **GUI** : We are to be aware of the remaining time using GUI visualized.
+
+* **time bomb** : The game is forcibly terminated after 100 seconds given to each team.
+
+* **chatting is flexible** : Block chatting while the user is drawing not to sharing answers.
+
+* **drawing panel** : User choice thickness,color of pencil.
