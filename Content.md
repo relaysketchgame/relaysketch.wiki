@@ -1,3 +1,11 @@
+## Server- Client.
+
+
+
+
+
+
+
 
 ## Relay sketch Server-Client Protocol
 `The all server messages format are <UPPERCASE>`
