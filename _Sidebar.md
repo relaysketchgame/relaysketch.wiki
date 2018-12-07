@@ -1,9 +1,8 @@
 # [Final Report](https://github.com/relaysketchgame/relaysketch/wiki/Final-Report)
-####  [Main Goal 설명?](https://github.com/relaysketchgame/relaysketch/wiki/Final-Report#main-goal)
+####  [Main Goal](https://github.com/relaysketchgame/relaysketch/wiki/Final-Report#main-goal)
 #### [Relay Sketch](https://github.com/relaysketchgame/relaysketch/wiki/Final-Report#relay-sketch)
-####  [멤버정보](https://github.com/relaysketchgame/relaysketch/wiki/Main-Goal#member-info)
-#### 타임라인
-#### role of memebers
+####  Member InforMation
+####  Role of each member
 
 ## [Content](https://github.com/relaysketchgame/relaysketch/wiki/Content)
 #### [[Server-Client]](https://github.com/relaysketchgame/relaysketch/wiki/Content#server-to-client)
