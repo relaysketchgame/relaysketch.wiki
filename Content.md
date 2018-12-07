@@ -2,7 +2,7 @@
    [server -> client]
   
      category(the type of words), words , send picture to other players, chatting , score ,
-     all members names , result from given answer
+     all members names , result from given answer  name list 
  
    [client -> server]
 
