@@ -8,4 +8,4 @@
 ## [Content](https://github.com/relaysketchgame/relaysketch/wiki/Content)
 #### [Server- Client Protocol](https://github.com/relaysketchgame/relaysketch/wiki/Content#relay-sketch-server-client-protocol)
 
-## Technology
+## [Technology](https://github.com/relaysketchgame/relaysketch/wiki/Technology)
