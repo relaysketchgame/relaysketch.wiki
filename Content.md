@@ -13,6 +13,16 @@
 ## Relay sketch Server-Client Protocol
 `The all server messages format are <UPPERCASE>` 
 
+> ###### < SUBMITNAME > < SUBMITTEAM >: select name or team.<br>
+> ###### < NAMEACCEPTED >: specify name is unique.<br>
+> ###### < GAMEFRAME >: show game panel.<br>
+> ###### < ALLIN > <SEQUENCE>  < GIVECATEGORY > < GIVEWORD > < TEAMVIEW >: setting game. <br>
+> ###### <SEND> < START >: show drawing panel.<br>
+> ###### < RECEIVE > < CANVAS >: sending picture<br>
+> ###### < SCORE > < Aanswer >< Banswer > < ANSWERCORRECT > < ANSWERWRONG >: update score<br>
+> ###### < AANSWERSHEET > < BAANSWERSHEET >: send answer panel.<br>
+> ###### < OUT >: finish game.
+
 ***
 
 ##### 1.Server continue to count the number of users that gets in , also when someone gets out Server also checks it . 
@@ -36,7 +46,7 @@
 ##### 10. user gives back the answer with message < Aanswer >+answer or < Banswer >+answer and wait for the result from the server. Server gets the message and check it is correct. Server specify team by the second char is A or B and print < ANSWERCORRECT > with score up or < ANSWERWRONG > and what was the answer. 
 
 ##### 11. Then update the scorepanel after message < SCORE>. After third user type the answer, the given word is changed and the drawing panel goes to first sequence user , repeat this sequence until given timer is over. 
-
+<br><br>
 ## Key feature
 
 * **play in different place** : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
