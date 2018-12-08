@@ -25,7 +25,7 @@ To implement Relay Sketch game using the network socket programming
 ***
 ##### 1. Each users connect IP and enter name select team.
         
-`If IP not connect then user can't enter name `
+`If IP not connect then user cannot select the team  `
 <br><br><img id= "login game panel" src="https://user-images.githubusercontent.com/44569994/49574741-6a58bd80-f984-11e8-928f-5a5f1a0cb6cd.png" width="60%"><br>
       ` If IP connect then user can enter name`
 <br><br><img id= "ip check" src="https://user-images.githubusercontent.com/44569994/49604238-bfbabc00-f9d0-11e8-93fe-9dfa48cfea00.png"  width="60%"><br>
