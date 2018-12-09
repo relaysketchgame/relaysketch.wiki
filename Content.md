@@ -48,6 +48,10 @@
 ##### 11. Then update the scorepanel after message < SCORE>. After third user type the answer, the given word is changed and the drawing panel goes to first sequence user , repeat this sequence until given timer is over. 
 <br><br>
 ## Key feature
+<br><img id="key feature" src="https://user-images.githubusercontent.com/44569994/49694267-96658000-fbca-11e8-91ee-e96b14107cc1.png" width=60%><br><br><br>
+
+
+***
 
 * **play in different place** : I had seen a similar game in an entertainment program. The game we designed need not play in the same place as the game we did in the entertainment program. All 6 users can play game in different places.
 
