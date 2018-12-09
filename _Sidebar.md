@@ -10,4 +10,4 @@
 #### [key feature](https://github.com/relaysketchgame/relaysketch/wiki/Content#key-feature)
 
 ## [Technology](https://github.com/relaysketchgame/relaysketch/wiki/Technology)
-## [Demo Viedo]
+## [Demo Viedo](https://github.com/relaysketchgame/relaysketch/wiki/Demo)
