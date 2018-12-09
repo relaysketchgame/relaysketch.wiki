@@ -66,4 +66,5 @@ To implement Relay Sketch game using the network socket programming
 
 <br><br>
 ## Role of members
-![role](https://user-images.githubusercontent.com/44570427/49682761-4c629880-fafd-11e8-95c1-454a5bd21a4b.PNG)
+![image](https://user-images.githubusercontent.com/44570427/49693730-6c0dc580-fbbe-11e8-8d21-56e4b58466de.png)
+
