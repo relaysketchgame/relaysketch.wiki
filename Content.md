@@ -1,4 +1,6 @@
 ## Server to Client
+<img src="https://user-images.githubusercontent.com/44569994/49694390-9ebeba80-fbcc-11e8-9be2-f02daf7d3a55.png" width="60%">
+
    [server -> client]
   
      category(the type of words), words , send picture to other players, chatting , score ,
