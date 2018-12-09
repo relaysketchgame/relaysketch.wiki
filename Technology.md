@@ -1,5 +1,9 @@
 ## Used technology for implementation
 
+<img src="https://user-images.githubusercontent.com/44569994/49694305-594dbd80-fbcb-11e8-8131-d0313ff0da0c.png" width="50%">
+
+***
+
 ##### * Store and send pictures(): 
 ###### The game is started, the “wait” picture is displayed until the picture drawn by the person in front comes. The client draws a picture and stores it in client_paint.png. Client send the picture that he/she drawn to the server and the server stored in server_get.png. Pass the picture named server_get.png to the client and stores named as client_get.png. The client draws a picture while seeing client_get.png. the drawing is saved as an update in client_paint.png. <br>
 
