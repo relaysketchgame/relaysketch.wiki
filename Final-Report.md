@@ -58,7 +58,9 @@ To implement Relay Sketch game using the network socket programming
      
 `if one player don't want to restart, then game is over.`
 <br><img id="win" src= "https://user-images.githubusercontent.com/44569994/49649549-d44c9200-fa6c-11e8-9b24-ca2df6e10f0b.png" width="30%" ><br><br>
-
+<br><br>
+##Example of category
+<img id="category" src="https://user-images.githubusercontent.com/44569994/49715053-929d3080-fc92-11e8-82bd-afb617666cbe.png" width="60%">
 
 <br><br>
 ## Information of members
