@@ -40,7 +40,7 @@ To implement Relay Sketch game using the network socket programming
 `User waits until another users enter the game that satisfies number of game players.`
 <img id="game_panel_0" src="https://user-images.githubusercontent.com/44570334/49721894-b4081780-fca6-11e8-841a-c95039bb6b1d.png" width="60%"> <br><br>
 ##### 4. The sequence is randomly selected and the category is shown to all 3 members.
-<img id="game_panel_3" src= "https://user-images.githubusercontent.com/44569994/49629316-4bae0180-fa2c-11e8-8f8c-3b957fe8ffae.png" width="60%" ><br><br>
+<img id="game_panel_3" src= "https://user-images.githubusercontent.com/44570334/49722584-72786c00-fca8-11e8-8137-223b3a8760de.png" width="60%" ><br><br>
 ` But the word is only given to the first user of each team.`
 <img id="game_panel_1" src= "https://user-images.githubusercontent.com/44569994/49629477-0938f480-fa2d-11e8-98da-dff11ba5ff12.png" width="60%" ><br><br>
 ##### 5. The first user draws a picture, and hands over the picture to the next user in the order.
