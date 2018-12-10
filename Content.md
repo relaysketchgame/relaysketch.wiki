@@ -42,7 +42,7 @@
 
 ##### 8. After < CANVAS > we need to give the saved picture to the next user. We give a < RECEIVE > message to users so that they can get ready for communicate with Server for its picture. Build new socket for download the picture. It also continue to download until the server's sending bytes and user's getting bytes is same. 
 
-##### 9. In this case if the next user is the last user in our case third person, we don't need to download or give a drawing panel because that user is for guessing what the picture was. So we consider this that last user can only get the answer-panel < AANSWERSHEET > or < BANSWERSHEET > which makes pop up to the third user.
+##### 9. If the next user is the last user (in our case third person), we don't need to download or give a drawing panel because that user is for guessing what the picture was. So we consider this that last user can only get the answer-panel < AANSWERSHEET > or < BANSWERSHEET > which makes pop up to the third user.
 
 ##### 10. User gives back the answer with < Aanswer >+answer or < Banswer >+answer message and wait for the result from the server. Server gets the message and check it is correct. Server specifies team by the second char is A or B and print < ANSWERCORRECT > with score up or < ANSWERWRONG > and what was the answer. 
 
