@@ -38,7 +38,7 @@ To implement Relay Sketch game using the network socket programming
 
 ##### 3. The game starts after 3 seconds when six player all enter the game and assign team.
 `User waits until another users enter the game that satisfies number of game players.`
-<img id="waiting" src="https://user-images.githubusercontent.com/44569994/49628989-8c0c8000-fa2a-11e8-98ce-6e7dc17dfaa7.png" width="60%" ><br><br>
+![image](https://user-images.githubusercontent.com/44570334/49721894-b4081780-fca6-11e8-841a-c95039bb6b1d.png)
 ##### 4. The sequence is randomly selected and the category is shown to all 3 members.
 <img id="game_panel_3" src= "https://user-images.githubusercontent.com/44569994/49629316-4bae0180-fa2c-11e8-8f8c-3b957fe8ffae.png" width="60%" ><br><br>
 ` But the word is only given to the first user of each team.`
