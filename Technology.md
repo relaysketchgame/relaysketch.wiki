@@ -14,10 +14,10 @@
 ###### The time given to each team to play a game is 100 seconds. Team A and team B play the same game for 100 seconds. For 100 seconds, the first user of each team draws a picture seeing the given word, second user sees the pictures drawn by the front person and draws and the last user guess the word. <br> 
 
 ##### * GUI swing(): 
-###### in the login window, buttons are visible when information is entered. the panels are made using images. If the chat window is beyond the visible portion of the screen, set all chats to be visible with JScrollPane and setLineWrap. In addition, we also implemented right GUI for each situation. <br>
+###### In the login window, buttons are visible when information is entered. The panels are made using images. If the chat window is beyond the visible portion of the screen, set all chats to be visible with JScrollPane and setLineWrap. In addition, we also implemented right GUI for each situation. <br>
 
 ##### * Restart(): 
-###### when the game is over after 100 seconds, ask all clients whether to restart the game. The client responds by pressing the “YES” or “NO” button. If clients answer “No”, the game doen’t restart. All the clients response “YES”, the game would be restart. <br>
+###### When the game is over after 100 seconds, ask all clients whether to restart the game. The client responds by pressing the “YES” or “NO” button. If clients answer “No”, the game doen’t restart. All the clients response “YES”, the game would be restart. <br>
 ##### * Namelist update(): 
 ###### There are two hash map. One is for team A and the other is for team B. Whenever a user enter, insert the user’s name into a user team’s hash map. When the user out, the name of the user in the hash map is deleted. Thus, the name in the hash map immediately update the current user’s input and output. <br>
 
@@ -28,4 +28,4 @@
 ###### If the client says the answer and the answer is correct, give a one point. The server updates the scores for all users on each team using PrintWriter. <br>
 
 ##### * Result(): 
-###### compares the scores obtained by each team, showing the “WIN” panel to the winning team, and the “LOSE” panel to the losing team. If two teams are drawn, show “DRAW” panel to all clients. <br>
+###### Compares the scores obtained by each team, showing the “WIN” panel to the winning team, and the “LOSE” panel to the losing team. If two teams are drawn, show “DRAW” panel to all clients. <br>
