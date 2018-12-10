@@ -19,11 +19,12 @@
 > ###### < GAMEFRAME >: show game panel.<br>
 > ###### < ALLIN > <SEQUENCE>  < GIVECATEGORY > < GIVEWORD > < TEAMVIEW >: setting game. <br>
 > ###### < SEND > < START >: show drawing panel.<br>
-> ###### < RECEIVE > < CANVAS >: sending picture<br>
+> ###### < ARECEIVE ><BRECEIVE> < ACANVAS > <BCANVAS>: sending picture<br>
 > ###### < SCORE > < Aanswer >< Banswer > < ANSWERCORRECT > < ANSWERWRONG >: update score<br>
 > ###### < AANSWERSHEET > < BAANSWERSHEET >: send answer panel.<br>
 > ###### < OUT >: finish game.
-
+> ###### < RESTART > : check to restart or not <br>
+> ###### < AFULL > < BFULL > : check if team member is full (3 people) <br>
 ***
 
 ##### 1.Server continues to count the number of users that get in, when someone gets out Server also checks it . 
@@ -47,6 +48,8 @@
 ##### 10. User gives back the answer with < Aanswer >+answer or < Banswer >+answer message and wait for the result from the server. Server gets the message and check it is correct. Server specifies team by the second char is A or B and print < ANSWERCORRECT > with score up or < ANSWERWRONG > and what was the answer. 
 
 ##### 11. Then update the score panel after message < SCORE >. After the third user types the answer, the given word is changed and the drawing panel goes to the user who has the first sequence, repeats this until 100 seconds is over. 
+
+##### 12. When game is over , the resultframe pops up and there's two button in it. one is Yes other is No. If Yes is clicked , <RESTART>YES is sent if it's No <RESTART>NO is sent. If all player clicks Yes which means 6 times , Game restarted same sequence above.
 <br><br>
 ## Key feature
 <br><img id="key feature" src="https://user-images.githubusercontent.com/44569994/49694267-96658000-fbca-11e8-91ee-e96b14107cc1.png" width=60%><br><br><br>
