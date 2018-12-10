@@ -47,7 +47,7 @@ To implement Relay Sketch game using the network socket programming
 ` All users receive same drawing panel`
 <br><img id="drawing panel" src= "https://user-images.githubusercontent.com/44570334/49722854-f7638580-fca8-11e8-8099-313f108c63fd.png" width="60%" ><br><br>
 ##### 6. The second member draws a picutre by guessing what the drawn picture was and hands over to the last person.
-<img id="second user" src= "https://user-images.githubusercontent.com/44569994/49659113-d6bbe580-fa86-11e8-9aa8-e6e5915f06c9.png" width="60%" ><br><br>
+<img id="second user" src= "https://user-images.githubusercontent.com/44570334/49724481-bbcaba80-fcac-11e8-9731-76474efb3828.png" width="60%" ><br><br>
 
 ##### 7. The last member looks at passed drawing and deduces answer. And if the last person match the answer, get one point.
    ` The chance of answering is only one.`
